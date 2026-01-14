@@ -102,8 +102,8 @@ dependencies = [
 
 [[package]]
 name = "arwen"
-version = "0.0.2"
-source = "git+https://github.com/konstin/arwen?branch=konsti%2Fmaintenance#4c25af5315b8b35c4682487af5c88831cb7d61d7"
+version = "0.0.3"
+source = "git+https://github.com/nichmor/arwen#ed497a160d4a98a9080ac68a36b2c38aa643b558"
 dependencies = [
  "clap",
  "goblin",
