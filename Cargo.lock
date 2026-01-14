@@ -103,7 +103,8 @@ dependencies = [
 [[package]]
 name = "arwen"
 version = "0.0.3"
-source = "git+https://github.com/nichmor/arwen#ed497a160d4a98a9080ac68a36b2c38aa643b558"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7a1f1e0654a90b72b2101483f56fe12ddcbb17469a583c40082efbd16911a596"
 dependencies = [
  "clap",
  "goblin",
