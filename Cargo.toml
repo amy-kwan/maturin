@@ -220,3 +220,6 @@ opt-level = 3
 opt-level = 3
 [profile.dev.package.msi]
 opt-level = 3
+
+[patch.crates-io]
+memmap2 = { git = "https://github.com/amy-kwan/memmap2-rs.git", rev = "4bd198d9aeb0bda282230f2180c8e7b395a8d954" }
