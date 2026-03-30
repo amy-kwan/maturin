@@ -102,7 +102,7 @@ clap_complete_command = { version = "0.6.1", optional = true }
 
 # cross compile
 cargo-zigbuild = { version = "0.22.1", default-features = false, optional = true }
-cargo-xwin = { version = "0.19.2", default-features = false, optional = true }
+cargo-xwin = { version = "0.21.4", default-features = false, optional = true }
 xz2 = { version = "0.1", optional = true }
 
 # log
@@ -228,3 +228,8 @@ opt-level = 3
 opt-level = 3
 [profile.dev.package.msi]
 opt-level = 3
+
+[patch.crates-io]
+socks = { git = "https://github.com/amy-kwan/rust-socks.git", branch = "amy-kwan/remove-byteorder" }
+msi = { git = "https://github.com/amy-kwan/rust-msi.git", branch = "amy-kwan/remove-byteorder" }
+cab = { git = "https://github.com/amy-kwan/rust-cab.git", branch = "amy-kwan/cab-remove_byteorder" }
